@@ -26,7 +26,6 @@ yarn-error.log*
 
 # local env files
 .env*.local
-.env
 
 # vercel
 .vercel
@@ -37,7 +36,6 @@ next-env.d.ts
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 
@@ -63,3 +61,4 @@ logs
 # Optional stylelint cache
 .stylelintcache
 
+config.bat
